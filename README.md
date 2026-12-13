@@ -13,6 +13,8 @@ Free sports analytics lessons and notebooks from [SportsDataHQ](https://sportsda
 | [Build your first NHL expected goals model](https://sportsdatahq.com/learn/nhl-expected-goals-model-for-beginners) | Beginner | Free key | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/nhl-expected-goals-model-for-beginners.ipynb) |
 | [Draw an NBA shot chart and sort it into zones](https://sportsdatahq.com/learn/nba-shot-chart-by-zone-python) | Beginner | Free key | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/nba-shot-chart-by-zone-python.ipynb) |
 | [Cricket run rate and the chase](https://sportsdatahq.com/learn/cricket-run-rate-and-the-chase-python) | Beginner | No | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/cricket-run-rate-and-the-chase-python.ipynb) |
+| [Regression to the mean in sports](https://sportsdatahq.com/learn/regression-to-the-mean-in-sports) | Beginner | No | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/regression-to-the-mean-in-sports.ipynb) |
+| [Win probability and calibration for beginners](https://sportsdatahq.com/learn/win-probability-and-calibration-for-beginners) | Beginner | No | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/win-probability-and-calibration-for-beginners.ipynb) |
 
 The full list, with the written walkthrough for each, is at [sportsdatahq.com/learn](https://sportsdatahq.com/learn).
 
