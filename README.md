@@ -7,9 +7,12 @@ Free sports analytics lessons and notebooks from [SportsDataHQ](https://sportsda
 | Lesson | Level | Key needed | Notebook |
 |---|---|---|---|
 | [Build NBA Elo ratings from scratch](https://sportsdatahq.com/learn/nba-elo-ratings-for-beginners) | Beginner | No | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/nba-elo-ratings-for-beginners.ipynb) |
-| [Tennis surface ratings for beginners](https://sportsdatahq.com/learn/tennis-surface-ratings-for-beginners) | Beginner | No | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/tennis-surface-ratings-for-beginners.ipynb) |
-| [A Poisson goals model for soccer](https://sportsdatahq.com/learn/poisson-goals-model-soccer) | Beginner | No | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/poisson-goals-model-soccer.ipynb) |
+| [Tennis surface ratings for beginners](https://sportsdatahq.com/learn/tennis-surface-ratings-for-beginners) | Intermediate | No | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/tennis-surface-ratings-for-beginners.ipynb) |
+| [A Poisson goals model for soccer](https://sportsdatahq.com/learn/poisson-goals-model-soccer) | Intermediate | No | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/poisson-goals-model-soccer.ipynb) |
 | [Your first sports API call in Python](https://sportsdatahq.com/learn/your-first-sports-api-call-python) | Beginner | Free key | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/your-first-sports-api-call-python.ipynb) |
+| [Build your first NHL expected goals model](https://sportsdatahq.com/learn/nhl-expected-goals-model-for-beginners) | Beginner | Free key | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/nhl-expected-goals-model-for-beginners.ipynb) |
+| [Draw an NBA shot chart and sort it into zones](https://sportsdatahq.com/learn/nba-shot-chart-by-zone-python) | Beginner | Free key | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/nba-shot-chart-by-zone-python.ipynb) |
+| [Cricket run rate and the chase](https://sportsdatahq.com/learn/cricket-run-rate-and-the-chase-python) | Beginner | No | [Open in Colab](https://colab.research.google.com/github/sports-data-hq/learn/blob/main/notebooks/cricket-run-rate-and-the-chase-python.ipynb) |
 
 The full list, with the written walkthrough for each, is at [sportsdatahq.com/learn](https://sportsdatahq.com/learn).
 
